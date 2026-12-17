@@ -20,6 +20,12 @@ export default {
       },
     },
     {
+      file: 'dist/highlightjs-vue.min.cjs',
+      format: 'cjs',
+      interop: 'default',
+      exports: 'default',
+    },
+    {
       file: 'dist/highlightjs-vue.esm.min.js',
       format: 'es',
       interop: "default",

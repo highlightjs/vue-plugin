@@ -7,12 +7,12 @@
   "types": "dist/vue.d.ts",
   "scripts": {
     "build": "rollup -c",
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "node test/commonjs.cjs",
     "publish": "npm publish --access public --tag next"
   },
   "exports": {
     ".": {
-      "require": "./dist/highlightjs-vue.min.js",
+      "require": "./dist/highlightjs-vue.min.cjs",
       "import": "./dist/highlightjs-vue.esm.min.js",
       "types": "./dist/vue.d.ts"
     }
